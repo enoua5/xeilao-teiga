@@ -10,8 +10,14 @@
     }
 }
 
-h4,h5,h6 {
+h4,
+h5,
+h6 {
     text-decoration: underline;
+}
+
+a[href$="wiki/todo"] {
+    color: #bf3c2c;
 }
 
 body {

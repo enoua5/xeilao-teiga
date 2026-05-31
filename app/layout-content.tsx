@@ -48,8 +48,8 @@ export function LayoutContent({ children }: { children?: React.ReactNode }) {
             aside={{
                 breakpoint: "md",
                 width: {
-                    "base": "30ch",
-                    "lg": "40ch",
+                    base: "25ch",
+                    lg: "30ch",
                 },
                 collapsed: { mobile: true, desktop: !has_h2 },
             }}

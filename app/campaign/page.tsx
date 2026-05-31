@@ -57,11 +57,13 @@ export default function CampaignHome() {
             </Text>
             <List>
                 <ListItem>
-                    <Link href="campaign/cosmology">
+                    <Link href="/campaign/cosmology">
                         Cosmology and Creation Myths
                     </Link>
                 </ListItem>
-                <ListItem>History</ListItem>
+                <ListItem>
+                    <Link href="/campaign/history">History</Link>
+                </ListItem>
                 <ListItem>Major locations and political entities</ListItem>
             </List>
         </Stack>
