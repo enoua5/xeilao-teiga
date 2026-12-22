@@ -41,11 +41,11 @@ function BasicInformation() {
             <div className={styles["row"]}>
                 <label>
                     Chief
-                    <input type="radio" name="rank" />
+                    <input type="radio" name="rank" value="chief" />
                 </label>
                 <label>
                     Lieutenant
-                    <input type="radio" name="rank" />
+                    <input type="radio" name="rank" value="lieutenant" />
                 </label>
             </div>
             <label>
