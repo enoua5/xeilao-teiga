@@ -21,6 +21,7 @@ import {
     Route as IconMapRoute,
     Article as IconArticle,
     Menu2 as IconMenu,
+    FileDescription as IconFileDescription,
 } from "tabler-icons-react";
 
 export function LayoutContent({ children }: { children?: React.ReactNode }) {
@@ -68,6 +69,12 @@ export function LayoutContent({ children }: { children?: React.ReactNode }) {
                         label="Campaign home"
                         href="/campaign"
                         leftSection={<IconMapRoute />}
+                    />
+                    <NavLink
+                        component={Link}
+                        label="Character sheet"
+                        href="/character-sheet"
+                        leftSection={<IconFileDescription />}
                     />
                     <NavLink
                         component={Link}

@@ -1,0 +1,207 @@
+@page {
+    page-orientation: upright;
+    margin: 0;
+}
+
+.character-sheet {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+
+    --color-shade: #ddd;
+    --divider-size: 0.2rem;
+
+    margin: 0;
+    width: 8.5in;
+    height: 11in;
+    color-scheme: light;
+    background-color: white;
+    color: black;
+    padding: 0.5in;
+    print-color-adjust: exact;
+
+    p {
+        margin: 0;
+    }
+
+    .aside {
+        color: #666;
+        font-size: 0.8em;
+    }
+
+    label {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5em;
+        min-width: 1ch;
+    }
+
+    input {
+        outline: 0;
+        border: 0;
+        border-bottom: 1px solid #666;
+        background-color: transparent;
+        accent-color: black;
+        min-width: 0;
+    }
+
+    input[type="text"] {
+        width: 100%;
+    }
+
+    .lined {
+        --line-height: 1.5em;
+
+        display: block;
+        width: 100%;
+        resize: none;
+        overflow: hidden;
+        outline: 0;
+        border: 0;
+        padding: 0 2px;
+        font: inherit;
+        line-height: var(--line-height);
+        height: calc(var(--line-height) * 2);
+
+        background-color: transparent;
+        background-image: linear-gradient(
+            to bottom,
+            transparent calc(var(--line-height) - 1px),
+            #666 calc(var(--line-height) - 1px)
+        );
+        background-size: 100% var(--line-height);
+        background-attachment: local;
+    }
+
+    input[type="number"] {
+        border: 1px solid #666;
+        width: 6ch;
+        background-color: white;
+
+        -moz-appearance: textfield;
+        &::-webkit-inner-spin-button,
+        &::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+    }
+
+    #main-layout {
+        display: grid;
+        grid-template-columns: 30ch 1fr;
+        gap: 2rem;
+        justify-content: stretch;
+        height: 100%;
+
+        h1,
+        h2 {
+            text-transform: uppercase;
+            margin: 0;
+            border-bottom: var(--divider-size) solid black;
+        }
+
+        h2 {
+            font-size: 1rem;
+        }
+
+        hr {
+            width: 100%;
+            color: #ddd;
+        }
+
+        .pip {
+            appearance: none;
+            border-radius: 50%;
+            border: 1px solid #666;
+            width: 1em;
+            height: 1em;
+
+            &:checked {
+                background-color: black;
+            }
+        }
+
+        table {
+            tbody {
+                tr:nth-child(even) {
+                    background-color: var(--color-shade);
+                }
+            }
+        }
+
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 0.25em;
+            justify-content: space-between;
+        }
+
+        #sidebar {
+            background-color: var(--color-shade);
+            border-top: var(--divider-size) solid black;
+            padding: 0.5rem;
+
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+
+            #category-list {
+                width: 100%;
+                border-collapse: collapse;
+
+                thead {
+                    color: #333;
+                    font-size: 0.8rem;
+                }
+
+                tbody {
+                    tr {
+                        border-top: 2px solid #666;
+                    }
+                    th {
+                        text-align: left;
+                    }
+                    td {
+                        text-align: center;
+                    }
+                    th,
+                    td {
+                        padding-block: 0.25rem;
+                    }
+                }
+            }
+        }
+
+        #content-section {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+
+            .game-name {
+                color: #666;
+                font-weight: bold;
+            }
+
+            h2 {
+                border: none;
+            }
+
+            #training-list {
+                width: 100%;
+                border-collapse: collapse;
+                text-align: left;
+
+                thead {
+                    color: #333;
+                    font-size: 0.8rem;
+                }
+
+                tbody {
+                    th,
+                    td {
+                        padding: 0.25rem;
+                    }
+                }
+            }
+        }
+    }
+}

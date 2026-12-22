@@ -10,6 +10,25 @@
     }
 }
 
+@media print {
+    header,
+    footer,
+    nav {
+        display: none !important;
+    }
+
+    body:has(#print-page) *:not(:has(#print-page), #print-page, #print-page *) {
+        display: none !important;
+    }
+
+    body:has(#print-page),
+    body :has(#print-page) {
+        margin: 0 !important;
+        padding: 0 !important;
+        min-height: 0 !important;
+    }
+}
+
 h4,
 h5,
 h6 {
@@ -25,4 +44,5 @@ body {
     margin: 0;
     --mantine-color-text: var(--foreground);
     --mantine-color-body: var(--background);
+    color-scheme: light dark;
 }
