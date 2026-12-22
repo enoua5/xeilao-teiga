@@ -19,14 +19,55 @@ function SkillCategoryRow({ name }: { name: string }) {
 
 function HarmItem({ index }: { index: number }) {
     return (
-        <div>
-            <input type="checkbox" className={styles["pip"]} name={`harm-${index}-die-0`} />
-            <input type="checkbox" className={styles["pip"]} name={`harm-${index}-die-1`} />
-            <input type="checkbox" className={styles["pip"]} name={`harm-${index}-die-2`} />
-            <input type="checkbox" className={styles["pip"]} name={`harm-${index}-die-3`} />
-            <input type="checkbox" className={styles["pip"]} name={`harm-${index}-die-4`} />
-            <input type="text" name={`harm-name-${index}`} />
-            <input type="text" name={`harm-effect-${index}`} />
+        <div
+            style={{
+                border: "1px solid black",
+                padding: "0.2rem",
+                display: "flex",
+                flexDirection: "row",
+            }}
+        >
+            <div style={{ display: "flex", flexDirection: "column" }}>
+                <input
+                    type="checkbox"
+                    className={styles["pip"]}
+                    name={`harm-${index}-die-0`}
+                />
+                <input
+                    type="checkbox"
+                    className={styles["pip"]}
+                    name={`harm-${index}-die-1`}
+                />
+                <input
+                    type="checkbox"
+                    className={styles["pip"]}
+                    name={`harm-${index}-die-2`}
+                />
+                <input
+                    type="checkbox"
+                    className={styles["pip"]}
+                    name={`harm-${index}-die-3`}
+                />
+                <input
+                    type="checkbox"
+                    className={styles["pip"]}
+                    name={`harm-${index}-die-4`}
+                />
+            </div>
+            <div style={{ display: "flex", flexDirection: "column" }}>
+                <input type="text" name={`harm-name-${index}`} />
+                <textarea
+                    className={styles["lined"]}
+                    rows={3}
+                    style={
+                        {
+                            "--textbox-rows": 3,
+                            "--line-height": "1.8em",
+                        } as React.CSSProperties
+                    }
+                    name={`harm-effect-${index}`}
+                />
+            </div>
         </div>
     );
 }
@@ -34,24 +75,6 @@ function HarmItem({ index }: { index: number }) {
 function BasicInformation() {
     return (
         <>
-            <label>
-                Name
-                <input type="text" name="name" />
-            </label>
-            <div className={styles["row"]}>
-                <label>
-                    Chief
-                    <input type="radio" name="rank" value="chief" />
-                </label>
-                <label>
-                    Lieutenant
-                    <input type="radio" name="rank" value="lieutenant" />
-                </label>
-            </div>
-            <label>
-                Station
-                <input type="text" name="station" />
-            </label>
             <label>
                 Species
                 <input type="text" name="species" />
@@ -78,9 +101,9 @@ function SkillCategorySection() {
                 </thead>
                 <tbody>
                     <SkillCategoryRow name="Body" />
-                    <SkillCategoryRow name="Machines" />
+                    <SkillCategoryRow name="Tech" />
                     <SkillCategoryRow name="People" />
-                    <SkillCategoryRow name="Knowledge" />
+                    <SkillCategoryRow name="Lore" />
                     <SkillCategoryRow name="Medicine" />
                     <SkillCategoryRow name="Magic" />
                     <SkillCategoryRow name="Attunment" />
@@ -102,15 +125,9 @@ function HarmSection() {
                 <input type="checkbox" name="out-of-action" />
             </label>
 
-            <hr />
-
             <HarmItem index={0} />
 
-            <hr />
-
             <HarmItem index={1} />
-
-            <hr />
 
             <HarmItem index={2} />
         </>
@@ -121,7 +138,7 @@ function NotesSection() {
     return (
         <>
             <h2>Notes</h2>
-            <textarea rows={6} name="notes"></textarea>
+            <textarea rows={8} name="notes"></textarea>
         </>
     );
 }
@@ -142,20 +159,52 @@ function TrainingRow({ index }: { index: number }) {
         <>
             <tr>
                 <td>
-                    <input type="text" name={`training-${index}-category`} style={{ width: "10ch" }} />
+                    <input
+                        type="text"
+                        name={`training-${index}-category`}
+                        style={{ width: "10ch" }}
+                    />
                 </td>
                 <td>
-                    <input type="text" name={`training-${index}-temperament`} style={{ width: "15ch" }} />
+                    <input
+                        type="text"
+                        name={`training-${index}-temperament`}
+                        style={{ width: "15ch" }}
+                    />
                 </td>
                 <td>
-                    <input type="text" name={`training-${index}-training`} style={{ width: "15ch" }} />
+                    <input
+                        type="text"
+                        name={`training-${index}-training`}
+                        style={{ width: "15ch" }}
+                    />
                 </td>
                 <td>
-                    <input type="checkbox" className={styles["pip"]} name={`training-${index}-pip-0`} />
-                    <input type="checkbox" className={styles["pip"]} name={`training-${index}-pip-1`} />
-                    <input type="checkbox" className={styles["pip"]} name={`training-${index}-pip-2`} />
-                    <input type="checkbox" className={styles["pip"]} name={`training-${index}-pip-3`} />
-                    <input type="checkbox" className={styles["pip"]} name={`training-${index}-pip-4`} />
+                    <input
+                        type="checkbox"
+                        className={styles["pip"]}
+                        name={`training-${index}-pip-0`}
+                    />
+                    <input
+                        type="checkbox"
+                        className={styles["pip"]}
+                        name={`training-${index}-pip-1`}
+                    />
+                    <input
+                        type="checkbox"
+                        className={styles["pip"]}
+                        name={`training-${index}-pip-2`}
+                    />
+                    <input
+                        type="checkbox"
+                        className={styles["pip"]}
+                        name={`training-${index}-pip-3`}
+                    />
+                    <input
+                        type="checkbox"
+                        className={styles["pip"]}
+                        name={`training-${index}-pip-4`}
+                    />
                 </td>
                 <td>
                     <input type="checkbox" name={`training-${index}-used`} />
@@ -181,32 +230,30 @@ function TrainingsSection() {
                     </tr>
                 </thead>
                 <tbody>
-                    {
-                        new Array(13).fill(0).map((_, index) => (
-                            <TrainingRow key={index} index={index} />
-                        ))
-                    }
+                    {new Array(13).fill(0).map((_, index) => (
+                        <TrainingRow key={index} index={index} />
+                    ))}
                 </tbody>
             </table>
         </div>
     );
 }
 
-function AbilityRow({
-    source
-}: {
-    source: string
-}) {
+function AbilityRow({ source }: { source: string }) {
     const source_key = source.toLowerCase();
 
     return (
         <tr>
             <td style={{ width: "15ch", verticalAlign: "bottom" }}>
-                {
-                    source_key.startsWith("other") ?
-                        <input type="text" name={`ability-source-${source_key}`} style={{ width: "15ch" }} /> :
-                        <p style={{ fontWeight: "bold" }}>{source}</p>
-                }
+                {source_key.startsWith("other") ? (
+                    <input
+                        type="text"
+                        name={`ability-source-${source_key}`}
+                        style={{ width: "15ch" }}
+                    />
+                ) : (
+                    <p style={{ fontWeight: "bold" }}>{source}</p>
+                )}
             </td>
             <td>
                 <textarea
@@ -216,10 +263,10 @@ function AbilityRow({
                 />
             </td>
             <td style={{ textAlign: "center", width: "5ch" }}>
-                <input type="number" name={`ability-cost-${source_key}`} /> 
+                <input type="number" name={`ability-cost-${source_key}`} />
             </td>
         </tr>
-    )
+    );
 }
 
 function AbilitiesSection() {
@@ -232,7 +279,9 @@ function AbilitiesSection() {
                     <tr>
                         <th scope="col">Source</th>
                         <th scope="col">Ability</th>
-                        <th scope="col" style={{ textAlign: "center" }}>Cost</th>
+                        <th scope="col" style={{ textAlign: "center" }}>
+                            Cost
+                        </th>
                     </tr>
                 </thead>
                 <tbody>
@@ -250,11 +299,13 @@ function AbilitiesSection() {
 
 function EquipmentSection() {
     return (
-        <div style={{
-            display: "flex",
-            flexDirection: "column",
-            gap: "0.5rem",
-        }}>
+        <div
+            style={{
+                display: "flex",
+                flexDirection: "column",
+                gap: "0.5rem",
+            }}
+        >
             <h2>Equipment</h2>
             <div className={styles["row"]}>
                 <label>
@@ -276,17 +327,52 @@ function EquipmentSection() {
                 <input type="text" name="item-ability" />
             </label>
         </div>
-    )
+    );
 }
 
 function ContentSection() {
     return (
         <div id={styles["content-section"]}>
-            <div>
+            <div id={styles["header"]}>
                 <p className={styles["game-name"]}>
-                    Dasu nai &#x02BB;iva no Xeilao Teiga
+                    Trials in the Dream of the Elder Spirit
                 </p>
-                <h1>Service Record</h1>
+                <div className={styles["row"]}>
+                    <h1 style={{ display: "block" }}>Service Record</h1>
+
+                    <label style={{ display: "flex", flexDirection: "column" }}>
+                        <input
+                            type="text"
+                            name="station"
+                            style={{ width: "10ch" }}
+                        />
+                        Station
+                    </label>
+
+                    <div>
+                        <label>
+                            <input type="radio" name="rank" value="chief" />
+                            Chief
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="rank"
+                                value="lieutenant"
+                            />
+                            Lt.
+                        </label>
+                    </div>
+
+                    <label style={{ display: "flex", flexDirection: "column" }}>
+                        <input
+                            type="text"
+                            name="name"
+                            style={{ width: "25ch" }}
+                        />
+                        Name
+                    </label>
+                </div>
             </div>
 
             <TrainingsSection />
