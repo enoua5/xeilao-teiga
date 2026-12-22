@@ -67,13 +67,22 @@
         line-height: var(--line-height);
         height: calc(var(--line-height) * var(--textbox-rows, 2));
 
+        --rule: linear-gradient(#666, #666);
         background-color: transparent;
-        background-image: linear-gradient(
-            to bottom,
-            transparent calc(var(--line-height) - 1px),
-            #666 calc(var(--line-height) - 1px)
-        );
-        background-size: 100% var(--line-height);
+        background-image:
+            var(--rule), var(--rule), var(--rule), var(--rule),
+            var(--rule), var(--rule), var(--rule), var(--rule);
+        background-size: 100% 1px;
+        background-repeat: no-repeat;
+        background-position:
+            0 calc(var(--line-height) * 1 - 1px),
+            0 calc(var(--line-height) * 2 - 1px),
+            0 calc(var(--line-height) * 3 - 1px),
+            0 calc(var(--line-height) * 4 - 1px),
+            0 calc(var(--line-height) * 5 - 1px),
+            0 calc(var(--line-height) * 6 - 1px),
+            0 calc(var(--line-height) * 7 - 1px),
+            0 calc(var(--line-height) * 8 - 1px);
         background-attachment: local;
     }
 
