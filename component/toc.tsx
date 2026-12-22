@@ -19,7 +19,7 @@ export default function ClientTableOfContents() {
             depthOffset={20}
             minDepthToOffset={2}
             scrollSpyOptions={{
-                selector: "h1,h2,h3",
+                selector: ":is(h1,h2,h3):not(#print-page *)",
             }}
             getControlProps={({ data }) => ({
                 onClick: () => data.getNode().scrollIntoView(),
