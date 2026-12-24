@@ -70,8 +70,8 @@
         --rule: linear-gradient(#666, #666);
         background-color: transparent;
         background-image:
-            var(--rule), var(--rule), var(--rule), var(--rule),
-            var(--rule), var(--rule), var(--rule), var(--rule);
+            var(--rule), var(--rule), var(--rule), var(--rule), var(--rule),
+            var(--rule), var(--rule), var(--rule);
         background-size: 100% 1px;
         background-repeat: no-repeat;
         background-position:
