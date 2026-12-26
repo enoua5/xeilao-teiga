@@ -1836,7 +1836,7 @@ export default function SystemPage() {
                 </li>
                 <li>
                     <strong>Knack:</strong> <em>Spirit Ward</em>. Once per{" "}
-                    <strong>Situation</strong>, when the GM places a{" "}
+                    <strong>Approach</strong>, when the GM places a{" "}
                     <strong>Damage Aspect</strong> from a magical, spiritual, or
                     elemental source on a <strong>Module</strong>, it is two
                     dice smaller.
@@ -1853,7 +1853,7 @@ export default function SystemPage() {
             <ul>
                 <li>
                     <strong>Provides:</strong> 8 <em>Power</em>, 1{" "}
-                    <em>Cooling</em>, 2 <em>Processing</em>, 2{" "}
+                    <em>Cooling</em>, 1 <em>Crew</em>, 2 <em>Processing</em>, 2{" "}
                     <em>Elemental</em> (colors set when installed or
                     reorganized)
                 </li>
