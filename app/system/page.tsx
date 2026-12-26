@@ -1853,7 +1853,7 @@ export default function SystemPage() {
             <ul>
                 <li>
                     <strong>Provides:</strong> 8 <em>Power</em>, 1{" "}
-                    <em>Cooling</em>, 1 <em>Crew</em>, 2 <em>Processing</em>, 2{" "}
+                    <em>Cooling</em>, 2 <em>Crew</em>, 2 <em>Processing</em>, 2{" "}
                     <em>Elemental</em> (colors set when installed or
                     reorganized)
                 </li>
