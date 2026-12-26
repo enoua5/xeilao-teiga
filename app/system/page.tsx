@@ -1742,10 +1742,9 @@ export default function SystemPage() {
                     <strong>Function:</strong> <em>Point Defense</em> 2
                 </li>
                 <li>
-                    <strong>Knack:</strong> <em>Intercept</em>. Once per{" "}
-                    <strong>Approach</strong>, a <strong>Damage Aspect</strong>{" "}
-                    the GM places on this or an adjacent <strong>Module</strong>{" "}
-                    is one die smaller.
+                    <strong>Knack:</strong> All <strong>Damage Aspects</strong>{" "}
+                    or <strong>Ticking Effects</strong> placed on an adjacent{" "}
+                    <strong>Module</strong> is one die smaller.
                 </li>
             </ul>
 
