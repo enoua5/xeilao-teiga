@@ -1919,8 +1919,8 @@ export default function SystemPage() {
 
             <ul>
                 <li>
-                    <strong>Provides:</strong> 2 <em>Elemental</em> of one
-                    color, chosen when installed or reorganized
+                    <strong>Provides:</strong> 2 <em>Elemental</em> of any
+                    colors, chosen when installed or reorganized
                 </li>
                 <li>
                     <strong>Cost:</strong> 1 <em>Power</em>
