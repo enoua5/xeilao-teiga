@@ -1391,14 +1391,25 @@ export default function SystemPage() {
             <h4>Maneuvering</h4>
 
             <p>
-                During ship-scale <strong>Situations</strong>, the GM states
-                which face each enemy is attacking from. The crew may turn the
-                ship 90° by spending one <strong>Success Point</strong>.
-                Alternatively, if the core&rsquo;s <em>Maneuvering</em>{" "}
-                <strong>Function</strong> was contributed to the{" "}
-                <strong>Approach Pool</strong> for a{" "}
-                <strong>Decisive Moment</strong>, the crew may turn once after
-                that roll regardless of its outcome.
+                During ship-scale <strong>Situations</strong>, each ship will be
+                exposed on one of its faces to each of the other ships. The GM
+                sets the orientation of each ship at the start of the{" "}
+                <strong>Situation</strong>. <strong>Directional Modules</strong>{" "}
+                can only target <strong>Modules</strong>{" "}
+                <strong>Exposed</strong> on the face of the target oriented
+                toward the other ship.
+            </p>
+
+            <p>
+                <strong>Turning</strong> rotates your Ship 90°, changing which
+                of your faces is oriented toward each enemy.
+            </p>
+
+            <p>
+                <strong>Flanking</strong> moves your ship relative to another in
+                order to target another side, effectively forcing the other ship
+                to turn 90°. The crew may flank an enemy by spending two{" "}
+                <strong>Success Points</strong>.
             </p>
 
             <h3>Damage</h3>
@@ -1865,9 +1876,8 @@ export default function SystemPage() {
                 <li>
                     <strong>Knack:</strong> <em>Pilot.</em> The{" "}
                     <strong>Core</strong> houses the ship&rsquo;s{" "}
-                    <strong>Pilot</strong>. Once per <strong>Approach</strong>,{" "}
-                    <em>Maneuvering</em> may be used without an operator, adding
-                    only its own pips.
+                    <strong>Pilot</strong>. Once per Decisive Moment, the{" "}
+                    <strong>Pilot</strong> may turn the Ship 90°.
                 </li>
                 <li>
                     There must be exactly one <strong>Core</strong> per ship.
@@ -2008,7 +2018,7 @@ export default function SystemPage() {
                     <strong>Function:</strong> <em>Distort Space</em> 3
                 </li>
                 <li>
-                    <strong>Feat:</strong> <em>Rend Space</em> (2 points). Until
+                    <strong>Feat:</strong> <em>Rend Space</em> (1 points). Until
                     the next <strong>Decisive Moment</strong>, you can target
                     any side of another <strong>Ship</strong> as if you were
                     there.
@@ -2031,10 +2041,10 @@ export default function SystemPage() {
                     <strong>Function:</strong> <em>Thrusters</em> 2
                 </li>
                 <li>
-                    <strong>Knack:</strong> <em>Burn</em>. After a{" "}
+                    <strong>Knack:</strong> <em>Strafing Burn</em>. After a{" "}
                     <strong>Decisive Moment</strong> in which <em>Thrusters</em>{" "}
-                    contributed, the crew may turn the <strong>Ship</strong>{" "}
-                    90°, in addition to any other turn.
+                    contributed, the crew may flank one enemy without spending{" "}
+                    <strong>Success Points</strong>.
                 </li>
             </ul>
 
