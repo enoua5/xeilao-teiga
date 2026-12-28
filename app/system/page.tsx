@@ -1753,8 +1753,11 @@ export default function SystemPage() {
                     <strong>Function:</strong> <em>Point Defense</em> 2
                 </li>
                 <li>
-                    <strong>Knack:</strong> All <strong>Damage Aspects</strong>{" "}
-                    or <strong>Ticking Effects</strong> placed on an adjacent{" "}
+                    <strong>
+                        Knack: <em>Defend Point</em>{" "}
+                    </strong>{" "}
+                    All <strong>Damage Aspects</strong> or{" "}
+                    <strong>Ticking Effects</strong> placed on an adjacent{" "}
                     <strong>Module</strong> is one die smaller.
                 </li>
             </ul>
