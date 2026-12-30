@@ -152,7 +152,20 @@ While choosing your starting **Trainings** for your character, consider what ski
 
 In addition to their **Trainings**, each character has a handful of **Abilities** describing the unique skills they bring to the team. A character’s **Species** and **Subspecies** each grant one. A character’s **Station** also grants them a **Station Ability**, and **Station Chiefs** get a **Specialty**. More **Abilities** can be added either through the effects of **Equipment** or as granted by the GM as the story evolves.
 
-**Abilities** can either be **Knacks** or **Feats**. A **Knack** is generally a passive ability that always applies, or that can be used once per **Approach**. A **Feat** has a **Success Point** cost, allowing **Success Points** to be spent on activating the **Feat** to get more out of a win in a **Decisive Moment**.
+**Abilities** can be **Knacks**, **Feats**, or **Maneuvers**.
+
+A **Knack** is either a passive ability that always applies, activates on a trigger,
+or that can be used a limited number of times, such as once per **Approach**.
+Using a **Knack** does not require passing the **Initiative Token**,
+and can be done freely whenever the **Knack**'s description allows.
+
+A **Feat** has a **Success Point** cost, allowing **Success Points** to be spent
+on activating the **Feat** to get more out of a win in a **Decisive Moment**.
+**Feats** can only be using during a **Decisive Moment**.
+
+A **Maneuver** is an action that can be used instead of making a contribution on a turn.
+When using a **Maneuver**, pass the **Initiative Token** as usual, rolling and raising **Pressure**.
+A **Maneuver** adds no dice to the **Approach Pool** and doesn't spend a **Training**.
 
 #### Ticking Effects
 
@@ -194,7 +207,11 @@ The Solarian species are not related genetically, but are still related spiritua
 
 The Tlaͯkeͣpeͬ are a humanoid species that live in small families of psychically linked bodies. Each body shares a mind with the body it budded from, creating a hive-mind individual. This link exists directly only between a child and parent body, and is severed if a body dies or is too far separate for too long; splitting the hive mind into two individuals from that point. Related hive minds tend to fill the same social roles for generations, keeping entire memories and a continuity of self through the centuries.
 
-**Knack:** _Hive Mind_. You are a single individual living in multiple bodies. You get two bodies that can be used in **Situations**. Bodies share one set of **Trainings** and usage of those **Trainings** per **Approach**; however, they coordinate perfectly and can collaborate on **Approaches** from great distances between each other. Physical harm to a body affects only that body; anything reaching the mind or soul affects all of them at once.
+**Knack:** _Hive Mind_. You are a single individual living in multiple bodies.
+You get two bodies that can be used in **Situations**.
+Bodies share one set of **Trainings** and **Abilities**, and their uses per **Approach**;
+however, they coordinate perfectly and can collaborate on **Approaches** from great distances between each other.
+Physical harm to a body affects only that body; anything reaching the mind or soul affects all of them at once.
 
 ##### Gallant Clan
 
@@ -248,7 +265,10 @@ The Nylen are a genus of species vaguely resembling large rodents. They are ambu
 
 ##### Fast
 
-**Knack:** _Quick Reflexes._ You are fast to react, and fast to act. Once per **Approach**, when a **Decisive Moment** occurs, you may make one more contribution using an unspent **Training** before the dice are rolled.
+**Knack:** _Quick Reflexes._
+You are fast to react, and fast to act.
+Once per **Approach**, when a **Decisive Moment** occurs,
+you may make one more contribution using an unspent **Training** before the dice are rolled.
 
 ##### Sturdy
 
@@ -308,7 +328,7 @@ The _Welfare_ station is in charge of crew health and morale. They oversee the q
 
 Your **Duty** is to track the ship’s **Provisions**, **Morale**, and **Available Crew**. You also make the final call on how the crew’s **Success Points** are divided between players. When a **Decisive Moment** is called, you will roll the **Triage Pool** and spend its successes on removing **Harm Aspects** and restoring **Available Crew**.
 
-**Knack:** _First Responder_. Once per **Approach**, you can roll the **Triage Pool** and spend its successes outside of a **Decisive Moment**, and immediately **Activate** crewed **Modules** the restored **Available Crew** allows for.
+**Maneuver:** _First Responder_. Once per **Approach**, you can roll the **Triage Pool** and spend its successes outside of a **Decisive Moment**, and immediately **Activate** crewed **Modules** the restored **Available Crew** allows for.
 
 ### Advancement
 
@@ -393,7 +413,7 @@ Each **Module** falls under the purview of a **Station**. A **Module** can only 
 
 At the start of a **Situation** and after each **Decisive Moment**, **Active Modules** that use **Processing** can be selected to be **Overclocked** until the next **Decisive Moment**. An **Overclocked Module’s** **Functions** count as having one additional pip, any **Overclock** **Abilities** it has become available, and the **Module** costs one additional **Processing**. If that puts the **Ship** over budget, Engineering decides which **Modules** to deactivate.
 
-#### Maneuvering
+#### Facing
 
 During ship-scale **Situations**, each ship will be exposed on one of its faces to each of the other ships. The GM sets the orientation of each ship at the start of the **Situation**. **Directional Modules** can only target **Modules** **Exposed** on the face of the target oriented toward the other ship.
 
@@ -423,7 +443,8 @@ If a **Module** provides **Away Support**, it can be used to contribute to an aw
 
 ##### Reloading
 
-If a module’s **Functions** or **Abilities** requires **Reloading**, they can only be used once until the end of a **Situation** or until a **Success Point** is spent to reload it.
+If a module’s **Functions** or **Abilities** requires **Reloading**, they can only be used once, then must be reloaded.
+They reload when a new **Approach** begins, or when a **Success Point** is spent to reload them.
 
 ##### Overclock
 
@@ -502,7 +523,11 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 
 - **Cost:** 1 _Processing_, 2 _Red_
 - **Integrity:** 2
-- **Knack:** _Lay Mines_. Once per **Approach**, you can lay mines in a small region of space. You may arm or disarm these mines once per **Decisive Moment** if _Mine Systems_ is **Active**. The mines are disarmed if _Mine Systems_ is taken **Offline**. When entering a mined area, **Ships** and other objects receive a **Ticking Effect**, or a one-die **Ticking Aspect**.
+- **Maneuver:** _Lay Mines_.
+    Once per **Approach**, you can lay mines in a small region of space.
+    You may arm or disarm these mines once per **Decisive Moment** if _Mine Systems_ is **Active** as a **Knack**.
+    The mines are disarmed if _Mine Systems_ is taken **Offline**.
+    When entering a mined area, **Ships** and other objects receive a **Ticking Effect**, or a one-die **Ticking Aspect**.
 
 ###### **Point-Defense Turret** _(1×1, Defense · 2 Requisition)_
 
@@ -544,15 +569,15 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 
 - **Provides:** 8 _Power_, 1 _Cooling_, 2 _Processing_, 2 _Elemental_ (colors set when installed or reorganized)
 - **Integrity:** 6
-- **Function:** _Maneuvering_ 2
-- **Knack:** _Pilot._ The **Core** houses the ship’s **Pilot**. Once per Decisive Moment, the **Pilot** may turn the Ship 90°.
+- **Function:** _Helm_ 2
+- **Maneuver:** _Pilot_. The **Core** houses the ship’s **Pilot**. Once per Decisive Moment, the **Pilot** may turn the Ship 90°.
 - There must be exactly one **Core** per ship.
 
 ###### **Auxiliary Reactor** _(1×2, Engineering · 2 Requisition)_
 
 - **Provides:** 3 _Power_
 - **Integrity:** 2
-- **Knack:** _Overcharge_. Once per **Approach**, provide 2 additional **Power** until the next **Decisive Moment**. While overcharged, this **Module** costs 1 **Cooling**.
+- **Maneuver:** _Overcharge_. Once per **Approach**, provide 2 additional **Power** until the next **Decisive Moment**, and immediately **Activate** **Modules** the extra **Power** allows for. While overcharged, this **Module** costs 1 **Cooling**.
 
 ###### **Coolant Reservoir** _(1×1, Engineering · 1 Requisition)_
 
@@ -614,14 +639,17 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 - **Integrity:** 2
 - **Function:** _Astronomy_ 2
 - **Knack:** _Stellar Cartography_. **Aspects** representing the surrounding space, such as asteroid fields, gravity wells, and stellar weather, can’t be **Hidden** from the crew, and their **Snatch Triggers** are always known.
-- **Overclock:** _Favorable Terrain_. Once per **Approach**, choose an **Aspect** representing the surrounding space. For the next **Decisive Moment**, its dice join the **Approach Pool** instead of the **Situation Pool**.
+- **Overclock:** _Favorable Terrain_.
+    *Astronomy Lab* gains a **Maneuver**:
+    once per **Approach**, choose an **Aspect** representing the surrounding space.
+    For the next **Decisive Moment**, its dice join the **Approach Pool** instead of the **Situation Pool**.
 
 ###### **Broad-spectrum Comms** _(1×1, Ops, Away Support · 2 Requisition)_
 
 - **Cost:** 1 _Power_, 1 _Processing_
 - **Integrity:** 2
 - **Function:** _Signal Intercept_ 2
-- **Knack:** _Decrypt_. Once per **Approach**, ask the GM one question about a piece of information a target **Ship** holds. They answer truthfully.
+- **Maneuver:** _Decrypt_. Once per **Approach**, ask the GM one question about a piece of information a target **Ship** holds. They answer truthfully.
 - **Overclock:** _Brute Force_. _Decrypt_ may be used once per **Decisive Moment**, rather than once per **Approach**.
 
 ###### **Comms Relay** _(1×1, Ops · 2 Requisition)_
@@ -640,14 +668,14 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 
 - **Cost:** 1 _Crew_, 2 _Processing_
 - **Integrity:** 2
-- **Knack:** _Launch Pods_. Launch an analytics pod to the surface of a planet you’re orbiting, or — with the aid of a _Warp Drive_ — to a target star system. You can read a broad array of data from the target once the pod arrives. Requires **Reloading**.
+- **Maneuver:** _Launch Pods_. Launch an analytics pod to the surface of a planet you’re orbiting, or — with the aid of a _Warp Drive_ — to a target star system. You can read a broad array of data from the target once the pod arrives. Requires **Reloading**.
 
 ###### **Sensor Array** _(1×1, Ops, Away Support · 3 Requisition)_
 
 - **Cost:** 1 _Power_, 1 _Cooling_, 2 _Processing_
 - **Integrity:** 2
 - **Function:** _Sensors_ 3
-- **Knack:** _Analysis_. Once per **Approach**, the crew may target an enemy **Module** that is **Obscured**, or a ship that is cloaked.
+- **Knack:** _Analysis_. Once per **Approach**, a contribution that targets an enemy may target an **Obscured** **Module**, or a ship that is cloaked.
 - **Overclock:** _Deep Sweep_. _Analysis_ may be used once per **Decisive Moment**, rather than once per **Approach**.
 
 ###### **Short-Range Scanner** _(1×1, Ops, Away Support · 1 Requisition)_
@@ -675,7 +703,7 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 
 - **Cost:** 1 _Crew_
 - **Integrity:** 3
-- **Knack:** _Ready Racks_. Once per **Approach**, **Reload** a **Module** without spending a **Success Point**.
+- **Maneuver:** _Ready Racks_. Once per **Approach**, **Reload** a **Module** without spending a **Success Point**.
 
 ###### **Shadow Ray** _(1×2, Weapons, Directional · 3 Requisition)_
 
@@ -688,7 +716,7 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 
 - **Cost:** 1 _Power_, 1 _Crew_
 - **Integrity:** 2
-- **Knack:** _Launch Shuttle_. The bay is equipped with two shuttles. Each shuttle gets one **Function** with 1 pip, chosen when the bay is installed or reorganized. Once per **Decisive Moment**, you may launch or land a shuttle carrying one to eight crew and passengers.
+- **Maneuver:** _Launch Shuttle_. The bay is equipped with two shuttles. Each shuttle gets one **Function** with 1 pip, chosen when the bay is installed or reorganized. Once per **Decisive Moment**, you may launch or land a shuttle carrying one to eight crew and passengers.
 
 ###### **Targeting Computer** _(1×1, Weapons · 1 Requisition)_
 
@@ -748,7 +776,7 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 - **Cost:** 1 _Power_, 1 _White_, 1 _Crew_
 - **Integrity:** 2
 - **Function:** _Medical Bay_ 2
-- **Knack:** _Triage Suite_. Once per **Approach**, restore two **Available Crew**.
+- **Maneuver:** _Triage Suite_. Once per **Approach**, restore two **Available Crew**, and immediately **Activate** crewed **Modules** the restored **Available Crew** allows for.
 
 ###### **Recreation Deck** _(1×2, Welfare · 2 Requisition)_
 
