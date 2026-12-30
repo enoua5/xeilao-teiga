@@ -13,13 +13,22 @@
   "dependencies": {
     "@mantine/core": "^8.3.5",
     "@mantine/hooks": "^8.3.5",
+    "hast-util-raw": "^9.2.2",
+    "hast-util-to-jsx-runtime": "^2.3.7",
+    "myst-common": "^1.13.0",
+    "myst-parser": "^1.8.1",
+    "myst-to-html": "^1.8.1",
+    "myst-transforms": "^1.4.1",
     "next": "^15.5.6",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "tabler-icons-react": "^1.56.0"
+    "tabler-icons-react": "^1.56.0",
+    "unified": "^11.0.5",
+    "vfile": "^6.0.3"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@types/hast": "^3.0.5",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
