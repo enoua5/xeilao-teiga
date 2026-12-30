@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         // Wiki pages get their own title template.
         return {
             title: {
-                absolute: title ? `${title} | XT Wiki` : "Zeilao Teiga Wiki",
+                absolute: title ? `${title} | XT Wiki` : "Xeilao Teiga Wiki",
             },
         };
     }
