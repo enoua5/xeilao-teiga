@@ -21,7 +21,7 @@ prev:
 
 ## Gleam
 
-## Sʻhàkw᷾a
+## S’hàkwa͐
 
 ### Tropical
 
