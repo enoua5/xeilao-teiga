@@ -40,9 +40,20 @@ When a player takes the **Initiative Token**, they make one contribution using o
 
 #### Pressure
 
-If a player passes the **Initiative Token** to a player that has already had it since the last **Decisive Moment**, the **Pressure** increases by one, and the GM rolls dice equal to the **Pressure**. If any of these dice roll a 6, the GM may snatch the **Initiative Token**.
+**Pressure** tracks the crew's ability to remain on the offensive through a push.
+It starts at zero at the beginning of an **Approach**,
+and resets to zero at each **Decisive Moment** or **Regroup**.
 
-**Pressure** resets to zero at each **Decisive Moment**.
+Each time a player passes the **Initiative Token** to another player,
+the GM first rolls dice equal to the current **Pressure**.
+If any of these dice roll a 6, the GM may **Snatch** the **Initiative Token**.
+After the roll, the **Pressure** rises by one.
+Because **Pressure** rises after the roll,
+passing while the **Pressure** is zero is always safe.
+
+A player can't pass the **Initiative Token** back to the player who just passed it to them,
+unless that's the only option.
+**Pressure** can never be below zero.
 
 #### Snatching
 
@@ -255,9 +266,9 @@ Each **Station** grants some **Abilities**. The **Station** **Ability** is an **
 
 The _Command_ station is the executive authority on the ship. They facilitate the coordination of the team, lead based on the advice of the other stations, and manage diplomacy.
 
-Your **Duty** is to track the **Pressure** and which players have held the **Initiative Token** since the start of a round. You also decide when to call a **Regroup**. When a **Decisive Moment** is called, you will gather the **Approach Pool** and make the roll.
+Your **Duty** is to track the **Pressure** and who passed the **Initiative Token** last. You also decide when to call a **Regroup**. When a **Decisive Moment** is called, you will gather the **Approach Pool** and make the roll.
 
-**Knack:** _Careful Retreat._ Once per **Situation**, when you call a **Regroup**, keep up to three dice in the **Approach Pool**.
+**Knack:** _Careful Retreat._ When you call a **Regroup**, you may keep up to three dice in the **Approach Pool**. If you do, the new **Approach** begins with **Pressure** at one.
 
 #### Defense
 
@@ -273,7 +284,7 @@ The _Engineering_ station is in charge of the ship’s engines and resources. Th
 
 Your **Duty** is to track the ship’s **Resource** budgets, and which **Modules** are **Active**, and to make the final call on which **Modules** to allocate **Resources** to. When a **Decisive Moment** is called, you will roll the **Repair Pool** and spend its successes on removing **Damage Aspects**.
 
-**Knack:** _Prime_. Once per **Decisive Moment**, when you pass the **Initiative Token**, attach a **Setup** allowing the next player’s contribution to add an extra die. A pass with a _Prime_ attached doesn’t raise **Pressure**.
+**Knack:** _Prime_. Once per **Decisive Moment**, when you pass the **Initiative Token**, attach a **Setup** allowing the next player’s contribution to add an extra die. A pass with a _Prime_ attached doesn’t roll or raise **Pressure**.
 
 #### Ops
 
@@ -451,7 +462,7 @@ The players will work together to choose **Modules** to outfit their ship, fitti
 - **Cost:** 1 _Power_, 1 _Processing_
 - **Integrity**: 2
 - **Function**: _Coordination_ 2
-- **Knack**: _Field Orders_. Once per **Approach**, after you contribute to an away team’s **Approach** through this **Module**, your next pass doesn’t raise **Pressure**.
+- **Knack**: _Field Orders_. Once per **Approach**, after you contribute to an away team’s **Approach** through this **Module**, your next pass doesn’t roll or raise **Pressure**.
 
 ###### **Diplomatic Suite** _(2×2, Command · 3 Requisition)_
 
